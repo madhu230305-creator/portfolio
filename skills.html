@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    background-color: #0d6efd;
+    padding: 15px;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #ffc107;
+}
+
+/* Content */
+.content {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    color: #0d6efd;
+}
+
+/* Skill card container */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Individual skill card */
+.skill-card {
+    background-color: white;
+    border-radius: 15px;
+    padding: 25px;
+    width: 250px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.skill-card h3 {
+    font-size: 1.3em;
+    margin-bottom: 20px;
+    color: #0d6efd;
+}
+
+/* Skill bar container */
+.skill {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.skill-name {
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.skill-bar {
+    background-color: #e7f1ff;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.skill-bar-fill {
+    height: 12px;
+    width: 0%;
+    background-color: #0d6efd;
+    border-radius: 20px;
+    transition: width 1.2s ease-in-out;
+}
+
+/* Fill on hover */
+.skill-card:hover .skill-bar-fill {
+    width: var(--skill-level);
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<div class="content">
+    <h1>Technical Skills</h1>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h3>My Skills</h3>
+
+            <div class="skill">
+                <div class="skill-name">Java</div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--skill-level: 90%; width:90%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">Python</div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--skill-level: 85%; width:85%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">SQL</div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--skill-level: 80%; width:80%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">HTML</div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--skill-level: 95%; width:95%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">CSS</div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--skill-level: 90%; width:90%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">JavaScript</div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--skill-level: 85%; width:85%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">Angular Basics</div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--skill-level: 75%; width:75%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">UI/UX</div>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" style="--skill-level: 80%; width:80%"></div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

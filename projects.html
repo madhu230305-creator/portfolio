@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects - Madhumitha Portfolio</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    background-color: #0d6efd;
+    padding: 15px;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #ffc107;
+}
+
+/* Content */
+.content {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    color: #0d6efd;
+}
+
+/* Project cards */
+.card {
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px 30px;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 900px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    text-align: left;
+}
+
+.card h3 {
+    cursor: pointer;
+    color: #0d6efd;
+    transition: 0.3s;
+}
+
+.card h3:hover {
+    color: #ffc107;
+}
+
+.project-details {
+    display: none;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+/* Expand icon */
+.card h3::after {
+    content: ' ▼';
+    float: right;
+    font-size: 0.8em;
+}
+
+.card.active h3::after {
+    content: ' ▲';
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<div class="content">
+<h1>Projects</h1>
+
+<!-- Smooth Sale Checkout System -->
+<div class="card">
+<h3 onclick="toggleProject(this)">Smooth Sale Checkout System</h3>
+<div class="project-details">
+<p>
+Developed an automated checkout system that improves billing speed and reduces waiting time. The system is designed to enhance user experience during purchases by automating billing and inventory management. Implemented using Java, HTML, CSS, and JavaScript with a clean interface for smooth transaction processing.
+</p>
+</div>
+</div>
+
+<!-- Cloud Hosted Banking Analytics -->
+<div class="card">
+<h3 onclick="toggleProject(this)">Cloud Hosted Banking Analytics</h3>
+<div class="project-details">
+<p>
+Created a cloud-based system to analyze financial data and monitor banking performance. The platform aggregates transactional data to generate insights on customer behavior and financial trends. Built using cloud services, Python, and web technologies, it supports real-time analytics and decision-making for banking institutions.
+</p>
+</div>
+</div>
+
+<!-- Transportation Logistics Tool -->
+<div class="card">
+<h3 onclick="toggleProject(this)">Transportation Logistics Tool</h3>
+<div class="project-details">
+<p>
+Designed a system to compare cost efficiency between electric and traditional vehicles for transportation logistics. The system calculates fuel costs, emissions, and fleet management metrics to optimize operational decisions. Implemented with Python and web technologies, it supports strategic planning for logistics companies.
+</p>
+</div>
+</div>
+
+<!-- Madhumitha Portfolio Website -->
+<div class="card">
+<h3 onclick="toggleProject(this)">Madhumitha Portfolio Website</h3>
+<div class="project-details">
+<p>
+Developed a professional portfolio website to showcase skills, projects, and experiences. Features a responsive design, a clean UI, and sections for Home, Education, Skills, Projects, and Contact. Built using HTML, CSS, JavaScript, and Angular, demonstrating modern web development practices and interactive UI elements.
+</p>
+</div>
+</div>
+
+<!-- Breast Cancer Detection Project -->
+<div class="card">
+<h3 onclick="toggleProject(this)">Explainable AI-based Breast Cancer Detection System</h3>
+<div class="project-details">
+<p>
+This project develops an intelligent and interpretable system for breast cancer detection using the Breast Cancer Wisconsin (Diagnostic) dataset. The system employs an AdaBoost classifier to classify tumors as benign or malignant with high accuracy. SHAP and LIME techniques provide global and instance-level explanations. The framework includes patient history analysis, risk trend visualization, and clinical recommendation support. Technologies used include Python, machine learning, and explainable AI libraries.
+</p>
+</div>
+</div>
+
+</div>
+
+<script>
+// Toggle project details
+function toggleProject(header) {
+    const card = header.parentElement;
+    const details = card.querySelector('.project-details');
+    const isVisible = details.style.display === 'block';
+    details.style.display = isVisible ? 'none' : 'block';
+    card.classList.toggle('active');
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Madhumitha Portfolio</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    background-color: #0d6efd;
+    padding: 15px 10px;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1em;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #ffc107;
+}
+
+/* Home Content */
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 4px solid #0d6efd;
+    object-fit: cover;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.8em;
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+/* About Me */
+p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    max-width: 700px;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.btn {
+    background-color: #0d6efd;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.1em;
+    margin: 10px;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background-color: #ffc107;
+    color: black;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.2em;
+    }
+    .profile-img {
+        width: 150px;
+        height: 150px;
+    }
+    p {
+        font-size: 1em;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<!-- Home Section -->
+<div class="content">
+
+    <!-- Profile Image -->
+    <img src="images/profile.jpg" alt="Madhumitha Profile" class="profile-img">
+
+    <!-- Name -->
+    <h1>K. Madhumitha</h1>
+
+    <!-- About Me -->
+    <p>
+        I am an Information Technology student at Panimalar Engineering College, Chennai City Campus (2022-2026). 
+        I am passionate about software development, creating user-friendly web applications, and exploring cloud technologies. 
+        My expertise includes Java, Web Development, and UI/UX design. I love building projects that combine creativity with efficiency.
+    </p>
+
+    <!-- Buttons -->
+    <div>
+        <button class="btn" onclick="openLinkedIn()">LinkedIn</button>
+        <button class="btn" onclick="downloadResume()">Download Resume</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

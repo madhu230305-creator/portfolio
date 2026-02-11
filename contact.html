@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Madhumitha Portfolio</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    background-color: #0d6efd;
+    padding: 15px;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #ffc107;
+}
+
+/* Content */
+.content {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    color: #0d6efd;
+}
+
+/* Contact Card */
+.card {
+    background-color: white;
+    border-radius: 15px;
+    padding: 25px 30px;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 700px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    transition: 0.3s;
+}
+
+.card p {
+    font-size: 1em;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+.btn {
+    background-color: #0d6efd;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 10px 5px 0 0;
+    font-size: 1em;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #ffc107;
+    color: black;
+}
+
+/* Map */
+.map-container {
+    margin-top: 20px;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 400px;
+    width: 100%;
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<div class="content">
+
+<h1>Contact Me</h1>
+
+<div class="card">
+    <p><strong>Email:</strong> madhu230305@gmail.com</p>
+    <p><strong>Phone:</strong> +91 8056039996</p>
+    <p><strong>Current Location:</strong> New Manali Town, Chennai, Tamil Nadu, India</p>
+    
+    <br>
+    <!-- Social Buttons -->
+    <button class="btn" onclick="openLinkedIn()">LinkedIn</button>
+    <button class="btn" onclick="openGitHub()">GitHub</button>
+</div>
+
+<!-- Google Map Embed (exact location of New Manali Town) -->
+<div class="card map-container">
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.536387490788!2d80.2576213152445!3d13.207409890591394!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a526c3d8faf019d%3A0x678ef7a4f3d932ab!2sManali%20New%20Town%2C%20Chennai%2C%20Tamil%20Nadu%20600103%2C%20India!5e0!3m2!1sen!2sin!4v1707599999999" 
+        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
